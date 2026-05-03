@@ -1,0 +1,13 @@
+#root {
+    border-inline: 0px solid var(--border);
+}
+
+:root {
+  --bg: #ffffff;
+  --text: #000000;
+}
+
+[data-theme="dark"] {
+  --bg: #1a1a1a;
+  --text: #ffffff;
+}
